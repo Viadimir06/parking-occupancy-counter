@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+.env
+
+# PyCharm / JetBrains
+.idea/
+
+# OS / temp
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Other 
+*.docx
